@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Personal portfolio showcasing my education, skills, projects and achievements.">
+
+    <title>My Portfolio | Personal Website</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript File -->
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body id="top">
+
+    <!-- ================= HEADER & NAVIGATION ================= -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                My<span>Portfolio.</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <button type="button" id="themeBtn" class="theme-btn"
+                aria-label="Switch to dark mode">
+                🌙 Dark Mode
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HOME / HERO SECTION ================= -->
+
+        <section id="home" class="hero section">
+
+            <div class="hero-content">
+
+                <p id="greeting" class="greeting">
+                    Welcome!
+                </p>
+
+                <h1>
+                    Hello, I'm <span class="highlight">SAI SRIVALLI</span>
+                </h1>
+
+                <h2 class="hero-title">
+                    Aspiring AI & ML Engineer
+                </h2>
+
+                <p class="hero-description">
+                    Passionate about programming, problem-solving
+                    and building intelligent solutions through
+                    technology.
+                </p>
+
+                <p class="hero-tagline" id="typingText">
+                    Turning ideas into reality.
+                </p>
+                 
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        View My Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+                <img src="images/profile.jpeg"
+                    alt="Profile photograph of Your Name">
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+
+        <section id="about" class="section about-section">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">GET TO KNOW ME</p>
+
+                <h2>About Me</h2>
+
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    Hello! I am a Computer Science and Engineering
+                    student interested in software development,
+                    artificial intelligence and machine learning.
+
+                    I enjoy learning new technologies, solving
+                    programming problems and developing practical
+                    projects that improve my technical skills.
+
+                    My goal is to become a skilled engineer and
+                    contribute to innovative technology solutions.
+                </p>
+
+                <h3>My Interests</h3>
+
+                <ul class="interests-list">
+
+                    <li>Artificial Intelligence</li>
+                    <li>Machine Learning</li>
+                    <li>Python Programming</li>
+                    <li>Web Development</li>
+                    <li>Problem Solving</li>
+                    <li>Technology Exploration</li>
+
+                </ul>
+
+                <h3>My Learning Journey</h3>
+
+                <ol class="journey-list">
+
+                    <li>Building strong programming fundamentals.</li>
+                    <li>Practising Data Structures and Algorithms.</li>
+                    <li>Learning databases and statistics.</li>
+                    <li>Exploring Machine Learning and Deep Learning.</li>
+                    <li>Developing real-world projects.</li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION SECTION ================= -->
+
+        <section id="education" class="section education-section">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
+
+                <h2>Education</h2>
+
+            </div>
+
+            <div class="education-table-container">
+
+                <table class="education-table">
+
+                    <caption>My Educational Qualifications</caption>
+
+                    <thead>
+
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Year</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>B.Tech - CSE</td>
+                            <td>RGUKT-NUZVID</td>
+                            <td>2025 - 2029</td>
+                        </tr>
+
+                        <tr>
+                            <td>PRE-UNIVERSITY-COURSE</td>
+                            <td>RGUKT-NUZVID</td>
+                            <td>2023 - 2025</td>
+                        </tr>
+
+                        <tr>
+                            <td>SSC</td>
+                            <td>ZPGHS CHODAVARAM</td>
+                            <td>2022-2023</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS SECTION ================= -->
+
+        <section id="skills" class="section skills-section">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">WHAT I KNOW</p>
+
+                <h2>My Skills</h2>
+
+                <p>
+                    Technologies and programming languages
+                    I am learning and working with.
+                </p>
+
+            </div>
+
+            <!-- Skills will be generated using JavaScript -->
+
+            <ul id="skillsGrid" class="skills-grid">
+
+            </ul>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+         <section id="projects" class="projects-section">
+    <h2>My Projects</h2>
+
+    <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+            <img
+                src="images/projects/project1.jpg"
+                alt="Screenshot of Project One"
+            >
+
+            <h3>Project One</h3>
+
+            <p>
+                A web-based project developed using
+                HTML, CSS and JavaScript. It provides
+                an interactive and user-friendly interface.
+            </p>
+
+            <a href="YOUR_GITHUB_LINK"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project
+            </a>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+            <img
+                src="images/projects/project2.png"
+                alt="Screenshot of Project Two"
+            >
+
+            <h3>Project Two</h3>
+
+            <p>
+                 Pramaan (AI-Powered Bid Compliance Verification Platform)
+
+An AI-powered procurement platform designed 
+to simplify and automate bid compliance verification. 
+It helps bidders verify their GST, PAN, Udyam, and tender-related documents
+ before submitting bids. The platform uses document processing, government database verification, and compliance scoring to improve 
+accuracy, transparency, and efficiency in the bidding process.</p>
+
+            <a href="https://pramaan-snowy.vercel.app/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project
+            </a>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+            <img
+                src="images/project3.png"
+                alt="Screenshot of Project Three"
+            >
+
+            <h3>Project Three</h3>
+
+            <p>
+                SAHAYA – Pilgrim Assistance Network
+
+SAHAYA is a web-based platform designed to help pilgrims access assistance and support during their pilgrimage. It connects pilgrims with volunteers, helpdesk staff, and coordinators to make assistance more accessible and organized. The platform aims to improve communication, coordination, and the overall pilgrimage experience through a user-friendly interface and role-based access for different users.
+
+Technologies: HTML, CSS, JavaScript, Supabase
+            </p>
+            <a href="https://srivalli-commits.github.io/SAHAYA-Godavari-Pushkaralu/"
+               target="_blank"
+               rel="noopener noreferrer">
+            
+            </a>
+
+            <a href="YOUR_GITHUB_LINK"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Project
+            </a>
+        </article>
+
+    </div>
+</section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+
+        <section id="contact" class="section contact-section">
+
+            <div class="section-heading">
+
+                <p class="section-subtitle">GET IN TOUCH</p>
+
+                <h2>Contact Me</h2>
+
+                <p>
+                    Have a project idea or want to connect?
+                    Feel free to send me a message.
+                </p>
+
+            </div>
+
+
+            <div class="contact-container">
+
+
+                <!-- Contact Form -->
+
+                <div class="contact-form-container">
+
+                    <form id="contactForm" action="#" method="post">
+
+                        <div class="form-group">
+
+                            <label for="name">Your Name</label>
+
+                            <input type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">Your Email</label>
+
+                            <input type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="msg">Your Message</label>
+
+                            <textarea id="msg"
+                                name="msg"
+                                rows="5"
+                                placeholder="Write your message..."
+                                required></textarea>
+
+                        </div>
+
+
+                        <button type="submit" class="btn btn-primary">
+                            Send Message
+                        </button>
+
+                        <p id="formMsg" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+
+                <!-- Contact Information -->
+
+                <div class="contact-details">
+
+                    <h3>Let's Connect</h3>
+
+                    <p>
+                        You can also reach me through
+                        my social profiles.
+                    </p>
+
+                    <ul class="social-links">
+
+                        <li>
+                            <a href="https://github.com/srivalli-commits"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                GitHub
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.linkedin.com/in/saisrivalli-seelam-7651b9346"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                LinkedIn
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="mailto:n230864@rguktn.ac.in">
+                                Email Me
+                            </a>
+                        </li>
+
+                    </ul>
+
+
+                    <!-- Iframe -->
+
+                    <div class="map-container">
+
+                        <iframe
+                            src="https://www.google.com/maps?q=India&output=embed"
+                            title="Map showing India"
+                            width="100%"
+                            height="250"
+                            loading="lazy">
+                        </iframe>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <p>
+                &copy; <span id="year"></span>
+                SAI SRIVALLI. All Rights Reserved.
+            </p>
+
+            <a href="#top" class="footer-top-link">
+                Back to Top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= BACK TO TOP BUTTON ================= -->
+
+    <button type="button" id="backToTop"
+        class="back-to-top"
+        aria-label="Back to top">
+
+        ↑
+
+    </button>
+
+
+</body>
+
+</html>
