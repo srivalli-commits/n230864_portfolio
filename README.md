@@ -30,8 +30,8 @@ Features
 
 Live Website
 
-https://srivalli-commits.github.io/my-portfolio/
+https://github.com/srivalli-commits/n230864_portfolio
 
 GitHub Repository
 
-https://github.com/srivalli-commits/my-portfolio
+https://github.com/srivalli-commits/n230864_portfolio
